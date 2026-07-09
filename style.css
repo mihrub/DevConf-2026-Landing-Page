@@ -105,3 +105,81 @@ section h1{
     margin: 5px 10px;
     color: #898686;   
 }
+.card-section{
+    text-align: center;
+    padding: 90px 30px ;
+}
+.card-section h2{
+    font-size: 40px;
+    padding-bottom: 15px;
+}
+.card-section p{
+    padding-left: 9px;
+    color: #898686;
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.card-items{
+    flex: 1;
+    flex-direction: column;
+    box-sizing: border-box;
+    justify-content: center;
+    text-align: left;
+    padding: 32px 36px;
+    border-radius: 10px;
+    border: 4px solid white;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2); 
+}
+.card-items p{
+    color: #898686;
+    margin-bottom: 10px;
+}
+.card-items h2{
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+.card-items ul li{
+    padding: 5px 0px 5px 10px;
+    color: #1D4ED8;
+}
+.card-items ul li span{
+    color: black;
+}
+.card-items hr{
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.card-items button{
+    color: #1D4ED8;
+    background-color: #FFFFFF;
+    border: 1px solid #1D4ED8 ;
+    border-radius: 10px;
+    height: 40px;
+    width: 300px;
+    cursor: pointer;
+    padding: 10px 20px;
+    margin-top: 20px;
+}
+.card-items.pro{
+    background-color: #0D1B2A;
+}
+.card-items.pro div h2{
+    color:white;
+}
+.card-items.pro ul li span{
+    color:#c3c0c0;
+}
+.card-items.pro div p span{
+    color: #1D4ED8;
+}
+.card-items.pro div button{
+    background-color: #1D4ED8;
+    color: #FFFFFF;
+}
