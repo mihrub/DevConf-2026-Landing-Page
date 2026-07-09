@@ -66,3 +66,42 @@ header{
     cursor: pointer;
     border: none;
 }
+.speakers-section{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding: 20px 80px;
+}
+section h1{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    font-size: 40px;
+}
+.speaker{
+    border-radius: 10px;
+    border: 4px solid white;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2); 
+}
+.speaker img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    max-width: 100%;
+}
+
+.par1-style{
+    color:#1D4ED8;
+    margin: 5px 10px;
+    padding-left: 10px;
+    font-weight: 600;
+}
+.h3-style{
+    padding-left: 10px;
+    margin: 5px 10px;
+    font-weight: bold;
+}
+.par2-style{
+    padding-left: 10px;
+    margin: 5px 10px;
+    color: #898686;   
+}
