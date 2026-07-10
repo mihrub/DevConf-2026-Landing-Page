@@ -222,3 +222,109 @@ footer p{
     font-size: 13px;
     font-weight: 100;
 }
+
+/* Tracks & Themes */
+.section-subtitle{
+    text-align: center;
+    color: #898686;
+    padding-bottom: 40px;
+}
+.tracks-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.track-card{
+    padding: 32px 28px;
+    border-radius: 10px;
+    border: 4px solid white;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+.track-icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #1D4ED8;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+.track-card h3{
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+.track-card p{
+    color: #898686;
+}
+
+/* Venue & Location */
+.venue-content{
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+.venue-details{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    justify-content: center;
+}
+.venue-info-item{
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+}
+.venue-info-item i{
+    color: #1D4ED8;
+    font-size: 20px;
+    padding-top: 4px;
+    width: 24px;
+    text-align: center;
+}
+.venue-info-item h3{
+    margin-bottom: 4px;
+    font-size: 17px;
+}
+.venue-info-item p{
+    color: #898686;
+}
+.venue-map{
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 4px solid white;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+    min-height: 320px;
+}
+.venue-map iframe{
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    border: none;
+    display: block;
+}
+
+/* Responsive tweaks for the two new sections */
+@media (max-width: 900px){
+    .tracks-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .venue-content{
+        flex-direction: column;
+    }
+}
+@media (max-width: 600px){
+    .tracks-grid{
+        grid-template-columns: 1fr;
+    }
+}
+/* Session End */
