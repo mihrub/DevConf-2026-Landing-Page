@@ -107,7 +107,7 @@ section h1{
 }
 .card-section{
     text-align: center;
-    padding: 90px 30px ;
+    padding: 60px 30px ;
 }
 .card-section h2{
     font-size: 40px;
@@ -123,6 +123,7 @@ section h1{
     gap: 30px;
     max-width: 1200px;
     margin: 0 auto;
+    margin-bottom: 50px;
 }
 .card-items{
     flex: 1;
@@ -182,4 +183,42 @@ section h1{
 .card-items.pro div button{
     background-color: #1D4ED8;
     color: #FFFFFF;
+}
+footer{
+    background-color: #0D1B2A;
+    padding: 20px 80px 20px;
+    height: 70px;
+}
+.footer-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-section div a {
+    text-decoration: none;
+    color: #e5e5e5;
+    margin-right: 24px;
+    font-weight: 100;
+    font-size: 13px;
+}
+.footer-link{
+    margin-right: 30px;
+}
+.footer-img{
+    display: flex;
+    gap: 10px;
+    color: #e5e5e5;
+    cursor: pointer;
+}
+footer hr{
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin-top: 20px;
+    margin-bottom: 16px;
+}
+footer p{
+    text-align: center;
+    color: #e5e5e5;
+    font-size: 13px;
+    font-weight: 100;
 }
